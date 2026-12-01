@@ -1,0 +1,2 @@
+D:\Dev\AdventOfCode\2022\AdventOfCode\x64\Release\AdventOfCode.exe
+D:\Dev\AdventOfCode\2023\AdventOfCode\x64\Release\AdventOfCode.exe

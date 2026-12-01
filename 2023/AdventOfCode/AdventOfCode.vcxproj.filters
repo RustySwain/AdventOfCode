@@ -1,0 +1,99 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Day1.input">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="Day2.input">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="Day3.input">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="Day4.input">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="Day5.input">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="Day6.input">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="Day7.input">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="Day8.input">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="Day9.input">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="Day10.input">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="Day11.input">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="Day12.input">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="Day13.input">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="Day14.input">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="Day15.input">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="Day16.input">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="Day17.input">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="Day18.input">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="Day19.input">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="Day20.input">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="Day21.input">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="Day22.input">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="Day23.input">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="Day24.input">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="Day25.input">
+      <Filter>Resource Files</Filter>
+    </None>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,55 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Dev\\AdventOfCode\\2024\\AdventOfCode\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7E99213A-A519-4A37-ADEC-E5C14A1DFE34}|AdventOfCode.vcxproj|D:\\Dev\\AdventOfCode\\2024\\AdventOfCode\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7E99213A-A519-4A37-ADEC-E5C14A1DFE34}|AdventOfCode.vcxproj|solutionrelative:main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E99213A-A519-4A37-ADEC-E5C14A1DFE34}|AdventOfCode.vcxproj|D:\\Dev\\AdventOfCode\\2024\\AdventOfCode\\Day5.input||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{7E99213A-A519-4A37-ADEC-E5C14A1DFE34}|AdventOfCode.vcxproj|solutionrelative:Day5.input||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "main.cpp",
+              "DocumentMoniker": "D:\\Dev\\AdventOfCode\\2024\\AdventOfCode\\main.cpp",
+              "RelativeDocumentMoniker": "main.cpp",
+              "ToolTip": "D:\\Dev\\AdventOfCode\\2024\\AdventOfCode\\main.cpp",
+              "RelativeToolTip": "main.cpp",
+              "ViewState": "AQIAANUBAAAAAAAAAAAswOoBAABbAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-12-01T03:25:35.715Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Day5.input",
+              "DocumentMoniker": "D:\\Dev\\AdventOfCode\\2024\\AdventOfCode\\Day5.input",
+              "RelativeDocumentMoniker": "Day5.input",
+              "ToolTip": "D:\\Dev\\AdventOfCode\\2024\\AdventOfCode\\Day5.input",
+              "RelativeToolTip": "Day5.input",
+              "ViewState": "AQIAAC0FAAAAAAAAAAAUwFsFAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2024-12-06T01:42:48.505Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

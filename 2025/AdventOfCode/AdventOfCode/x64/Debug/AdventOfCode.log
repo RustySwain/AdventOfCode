@@ -1,0 +1,4 @@
+﻿  main.cpp
+D:\Dev\AdventOfCode\2025\AdventOfCode\main.cpp(230,19): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+D:\Dev\AdventOfCode\2025\AdventOfCode\main.cpp(231,19): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  AdventOfCode.vcxproj -> D:\Dev\AdventOfCode\2025\AdventOfCode\x64\Debug\AdventOfCode.exe

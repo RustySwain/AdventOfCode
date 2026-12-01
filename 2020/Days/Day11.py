@@ -1,4 +1,5 @@
 import	copy,\
+		time,\
 		\
 		CoreLib
 
@@ -8,6 +9,13 @@ class SeatingSystem(CoreLib.BasePuzzle):
 
 	def ParseInput(self, input):
 		self.inputData = [[0 if char == '.' else 1 for char in line] for line in CoreLib.InputLineSplit(input)]
+
+	def deepcopy(self, iter):
+		startDeepCopy = time.perf_counter_ns()
+		ret = copy.deepcopy(iter)
+		endDeepCopy = time.perf_counter_ns()
+		self.copyTime += endDeepCopy - startDeepCopy
+		return ret
 
 	def GetNumOccupiedAdjacent(self, seating, x, y):
 		numOccupiedAdjacent = 0
@@ -46,7 +54,7 @@ class SeatingSystem(CoreLib.BasePuzzle):
 		return numOccupiedLOS
 
 	def SimulateUntilStable(self, seating, maxOccupied, testAdjacentFunc):
-		nextSeating = copy.deepcopy(seating)
+		nextSeating = self.deepcopy(seating)
 		numChanged = 1
 		while numChanged:
 			numChanged = 0
@@ -61,19 +69,23 @@ class SeatingSystem(CoreLib.BasePuzzle):
 					elif numOccupiedAdjacent >= maxOccupied and seating[y][x] == 2:
 						nextSeating[y][x] = 1
 						numChanged += 1
-			seating = copy.deepcopy(nextSeating)
+			seating = self.deepcopy(nextSeating)
 		return seating
 
 	def Run(self, args):
+		return 0 #temp until this is optimized
 		part = args
-		seating = copy.deepcopy(self.inputData)
+		self.copyTime = 0
+		seating = self.deepcopy(self.inputData)
 		self.width = len(seating[0])
 		self.height = len(seating)
 		if part == 1:
 			stableSeating = self.SimulateUntilStable(seating, 4, self.GetNumOccupiedAdjacent)
+			print('{0} ms spent copying'.format(self.copyTime / 1000000))
 			return len([x for y in stableSeating for x in y if x == 2])
 		elif part == 2:
 			stableSeating = self.SimulateUntilStable(seating, 5, self.GetNumOccupiedLOS)
+			print('{0} ms spent copying'.format(self.copyTime / 1000000))
 			return len([x for y in stableSeating for x in y if x == 2])
 
 class Day11(CoreLib.BaseDay):

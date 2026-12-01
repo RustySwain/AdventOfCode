@@ -1,0 +1,37 @@
+﻿  main.cpp
+D:\Dev\AdventOfCode\2023\AdventOfCode\main.cpp(184,16): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+D:\Dev\AdventOfCode\2023\AdventOfCode\main.cpp(185,17): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+D:\Dev\AdventOfCode\2023\AdventOfCode\main.cpp(278,14): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+D:\Dev\AdventOfCode\2023\AdventOfCode\main.cpp(282,14): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+D:\Dev\AdventOfCode\2023\AdventOfCode\main.cpp(342,17): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+D:\Dev\AdventOfCode\2023\AdventOfCode\main.cpp(366,17): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+D:\Dev\AdventOfCode\2023\AdventOfCode\main.cpp(369,23): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+D:\Dev\AdventOfCode\2023\AdventOfCode\main.cpp(398,26): warning C4244: 'initializing': conversion from 'unsigned __int64' to 'int', possible loss of data
+D:\Dev\AdventOfCode\2023\AdventOfCode\main.cpp(399,25): warning C4244: 'initializing': conversion from 'unsigned __int64' to 'int', possible loss of data
+D:\Dev\AdventOfCode\2023\AdventOfCode\main.cpp(461,34): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+D:\Dev\AdventOfCode\2023\AdventOfCode\main.cpp(470,34): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+D:\Dev\AdventOfCode\2023\AdventOfCode\main.cpp(866,29): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+D:\Dev\AdventOfCode\2023\AdventOfCode\main.cpp(908,38): warning C4244: '+=': conversion from '__int64' to 'int', possible loss of data
+D:\Dev\AdventOfCode\2023\AdventOfCode\main.cpp(916,38): warning C4244: '+=': conversion from '__int64' to 'int', possible loss of data
+D:\Dev\AdventOfCode\2023\AdventOfCode\main.cpp(937,11): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+D:\Dev\AdventOfCode\2023\AdventOfCode\main.cpp(938,11): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+D:\Dev\AdventOfCode\2023\AdventOfCode\main.cpp(1209,15): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+D:\Dev\AdventOfCode\2023\AdventOfCode\main.cpp(1222,14): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+D:\Dev\AdventOfCode\2023\AdventOfCode\main.cpp(1223,17): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+D:\Dev\AdventOfCode\2023\AdventOfCode\main.cpp(1395,18): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+D:\Dev\AdventOfCode\2023\AdventOfCode\main.cpp(1402,30): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+D:\Dev\AdventOfCode\2023\AdventOfCode\main.cpp(1473,21): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+D:\Dev\AdventOfCode\2023\AdventOfCode\main.cpp(1611,15): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+D:\Dev\AdventOfCode\2023\AdventOfCode\main.cpp(1638,16): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+D:\Dev\AdventOfCode\2023\AdventOfCode\main.cpp(1752,16): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+D:\Dev\AdventOfCode\2023\AdventOfCode\main.cpp(1754,82): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+D:\Dev\AdventOfCode\2023\AdventOfCode\main.cpp(1968,31): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+D:\Dev\AdventOfCode\2023\AdventOfCode\main.cpp(1980,32): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+D:\Dev\AdventOfCode\2023\AdventOfCode\main.cpp(1992,32): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+D:\Dev\AdventOfCode\2023\AdventOfCode\main.cpp(2064,37): warning C4244: '=': conversion from 'unsigned __int64' to 'int', possible loss of data
+  Generating code
+  2 of 2250 functions (<0.1%) were compiled, the rest were copied from previous compilation.
+    0 functions were new in current compilation
+    0 functions had inline decision re-evaluated but remain unchanged
+  Finished generating code
+  AdventOfCode.vcxproj -> D:\Dev\AdventOfCode\2023\AdventOfCode\x64\Release\AdventOfCode.exe

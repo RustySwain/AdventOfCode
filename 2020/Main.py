@@ -16,9 +16,9 @@ def importDay(dayNum):
 def main(args):
 	# Determine which days were requested to test.
 	dayNumsToRun = args
-	numLoops = 100
+	numLoops = 1#100
 	if (len(dayNumsToRun) == 0):
-		dayNumsToRun = [i for i in range(1, 13)]
+		dayNumsToRun = [i for i in range(1, 17)]
 	days = [importDay(int(day)) for day in dayNumsToRun]
 
 	# Run the tests.
